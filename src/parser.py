@@ -277,15 +277,7 @@ def parse_transaction_message(text: str, message_id: str, categorias_disponibles
     try:
         # Nota: Mantengo el modelo que elegiste probar manualmente
         chat = client.chats.create(
-<<<<<<< HEAD
-<<<<<<< Updated upstream
-            model='gemini-flash-lite-latest',
-=======
             model='gemini-helium',
->>>>>>> Stashed changes
-=======
-            model='gemini-3.5-flash-lite',
->>>>>>> d0c4014743459da7f2851af3085d95367d41896a
             config=types.GenerateContentConfig(
                 system_instruction=get_system_prompt(categorias_disponibles),
                 response_mime_type="application/json",
