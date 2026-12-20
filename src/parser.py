@@ -277,7 +277,11 @@ def parse_transaction_message(text: str, message_id: str, categorias_disponibles
     try:
         # Nota: Mantengo el modelo que elegiste probar manualmente
         chat = client.chats.create(
+<<<<<<< Updated upstream
             model='gemini-flash-lite-latest',
+=======
+            model='gemini-helium',
+>>>>>>> Stashed changes
             config=types.GenerateContentConfig(
                 system_instruction=get_system_prompt(categorias_disponibles),
                 response_mime_type="application/json",
@@ -507,7 +511,11 @@ def responder_consulta_natural(pregunta: str, transacciones: list[dict]) -> str:
 
     try:
         chat = client.chats.create(
+<<<<<<< Updated upstream
             model='gemini-flash-lite-latest',
+=======
+            model='gemini-helium',
+>>>>>>> Stashed changes
             config=types.GenerateContentConfig(
                 system_instruction=prompt_router,
                 response_schema=AnalisisQuery,
@@ -752,7 +760,7 @@ def responder_consulta_natural(pregunta: str, transacciones: list[dict]) -> str:
             if total > 0:
                 try:
                     prompt_opinion = f"Acabo de calcular este gasto: {respuesta_final}. Dame 1 frase amable, amistosa y súper breve opinando sobre esta distribución de gastos. No des formato markdown."
-                    chat_op = client.chats.create(model='gemini-flash-lite-latest')
+                    chat_op = client.chats.create(model='gemini-helium')
                     opinion = chat_op.send_message(prompt_opinion)
                     respuesta_final += f"\n\n🤖 _{opinion.text.strip()}_"
                 except Exception:
@@ -916,7 +924,11 @@ def generar_comentario_ironico(
     
     try:
         chat = client.chats.create(
+<<<<<<< Updated upstream
             model='gemini-flash-lite-latest',
+=======
+            model='gemini-helium',
+>>>>>>> Stashed changes
             config=types.GenerateContentConfig(
                 system_instruction=system_instruction,
                 temperature=temperature
@@ -948,7 +960,11 @@ def parse_multi_transaction_message(text: str, base_message_id: str, categorias_
     
     try:
         chat = client.chats.create(
+<<<<<<< Updated upstream
             model='gemini-flash-lite-latest',
+=======
+            model='gemini-helium',
+>>>>>>> Stashed changes
             config=types.GenerateContentConfig(
                 system_instruction=prompt_multi,
                 response_mime_type="application/json",

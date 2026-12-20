@@ -24,7 +24,7 @@ La gracia principal es que le puedes hablar en lenguaje natural (por ejemplo: *"
 
 *   **Lenguaje:** Python 3.12+
 *   **Framework:** FastAPI (recibe los webhooks de Telegram).
-*   **IA:** Google GenAI SDK (`gemini-flash-lite-latest`) con *Structured Outputs* (JSON).
+*   **IA:** Google GenAI SDK (`gemini-helium`) con *Structured Outputs* (JSON).
 *   **Base de Datos:** Google Sheets (API V4) usando una Service Account.
 *   **Despliegue:** Yo actualmente lo tengo corriendo en [Render](https://render.com) en su capa gratuita (Web Service). Al usar FastApi y Gunicorn, es muy fácil de desplegar.
 
