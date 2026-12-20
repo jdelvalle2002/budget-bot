@@ -515,15 +515,7 @@ def responder_consulta_natural(pregunta: str, transacciones: list[dict]) -> str:
 
     try:
         chat = client.chats.create(
-<<<<<<< HEAD
-<<<<<<< Updated upstream
-            model='gemini-flash-lite-latest',
-=======
             model='gemini-helium',
->>>>>>> Stashed changes
-=======
-            model='gemini-3.5-flash-lite',
->>>>>>> d0c4014743459da7f2851af3085d95367d41896a
             config=types.GenerateContentConfig(
                 system_instruction=prompt_router,
                 response_schema=AnalisisQuery,
